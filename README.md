@@ -40,7 +40,7 @@ That's it. It opens right in your browser—press **`Ctrl+V`** (or **`Cmd+V`** o
 ---
 
 <details>
-<summary><strong>Need to install Node.js or Python, host on GitHub Pages, or stop the background helper?</strong></summary>
+<summary><strong>Need to install Node.js or Python or stop the background helper?</strong></summary>
 
 ### Install Node.js or Python 3
 
@@ -51,10 +51,6 @@ That's it. It opens right in your browser—press **`Ctrl+V`** (or **`Cmd+V`** o
 
 * **Terminal (`node` / `python3`):** Press **`Ctrl+C`** (or run `pkill -f folio_bg.py`).
 * **Windows (`.bat`):** End **Windows PowerShell** in Task Manager (**`Ctrl+Shift+Esc`**).
-
-### Host on GitHub Pages
-
-Rename **`Folio_Fixed.html`** to **`index.html`**, push to **`main`**, and enable **Settings → Pages → Deploy from branch (`main`)**. Every visitor's data still stays local in their own browser.
 
 </details>
 
