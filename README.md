@@ -1,5 +1,3 @@
----
-
 # Folio
 
 A quiet, offline clipboard history page—no accounts, no cloud, no setup.
