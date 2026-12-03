@@ -1,76 +1,54 @@
 # Folio
 
-A quiet, single-file page for saving, searching, and organizing text you copy or paste.
-
-**No Node.js, no Python, no `npm install`, and no internet required.** Everything runs from one self-contained `.html` file inside your web browser.
+A quiet, private page that saves everything you copy—even in the background from other apps.
 
 ---
 
-## What You Need
-- Any modern web browser (Chrome, Edge, Safari, or Firefox).
-- That's it. No Node.js, no backend server, and no build step.
+## Why Do You Sometimes Need Python? (Explained Simply)
+
+Imagine your web browser (like Chrome or Safari) is a **locked treehouse**. It keeps websites from peeking outside the window at the rest of your computer—which is great for keeping you safe!
+
+Because of that locked window, a normal web page can't see when you copy a word in another app (like a game, chat, or school document).
+
+To catch what you copy from *other* apps, Folio uses a tiny **helper** that sits quietly on your computer and hands your copied words straight to your Folio page:
+
+- **On Windows**: Your computer already comes with its own built-in helper (**PowerShell**), so you **don't need to download Python or Node.js at all!**
+- **On Mac or Linux**: The helper is written in **Python** (a free language that computers understand, like a translator). Most Macs and Linux computers already have it, and if yours doesn't, it takes 1 minute to download.
+- **Do you need Node.js?** **No!** Folio does not use Node.js at all.
 
 ---
 
-## How It Works (Under the Hood)
+## How Folio Keeps Everything Private
 
-1. **Everything Is Bundled Into One File**
-   All CSS styles, SVG icons, the variable `Inter` font, and the JavaScript app live directly inside `Folio_Fixed.html`. When you open it, your browser reads that single local file—nothing is fetched from the internet.
-2. **Capturing & Saving Text**
-   - **Auto-capture**: Listens for `copy` events on the page and global `Ctrl+V` / `Cmd+V` pastes outside text boxes.
-   - **Paste from clipboard**: Uses your browser's built-in Clipboard API (`navigator.clipboard.readText()`) when you click the button.
-   - **Duplicate check**: Trims extra spaces and bumps matching entries to the top instead of creating duplicates.
-3. **Interactive Headline**
-   Each letter in the hero title tracks its distance from your mouse using a spring animation and adjusts its `Inter` variable font weight (`200` to `900`) in real time (paused automatically if `prefers-reduced-motion` is enabled).
+1. **Zero Internet**: Folio never talks to the internet. Everything (colors, icons, font, and code) lives right inside your folder.
+2. **Stays Only on Your Computer**:
+   - In **Background Mode**, your copied words are saved in one private file on your own computer (`~/.folio/clips.json`) and shown only to you at `http://127.0.0.1:4789`.
+   - In **Browser-Only Mode**, your words stay inside your browser's own storage.
+3. **Mask Text**: Click **Mask text** to turn your words into `••••••••••••` so nobody looking at your screen can read them.
+4. **Passcode Lock**: Click **Lock** to put a secret passcode on the page whenever you walk away. You can remove it anytime with **Remove passcode**.
+5. **Clear All**: Click **Clear all** twice to erase everything right away.
 
----
-
-## How Folio Keeps Your Data Private
-
-1. **Zero Network Requests**: Folio never connects to any server, API, or analytics service.
-2. **Browser-Only Storage (`localStorage`)**: Your notes, pins, and preferences are saved locally in your browser on your own device—never in the cloud.
-3. **Mask Text**: Click **Mask text** to hide every note title and body behind `••••••••••••` so nobody walking by can read your screen.
-4. **Passcode Screen Lock**: Click **Lock** to set a passcode that hides your notes behind a lock screen when you step away. You can remove it anytime via **Remove passcode**.
-5. **Two-Tap Clear All**: Click **Clear all** twice within 3 seconds to wipe all saved notes and any passcode from your browser.
-
-> **Good to know:** Browser `localStorage` is stored unencrypted on your device, and the passcode protects the screen view. If you use a shared or public computer, click **Clear all** twice before leaving.
+> **Tip:** If you share a computer with other people, click **Clear all** twice before you leave.
 
 ---
 
 ## Step-by-Step Setup
 
-### Option A: Open Directly on Your Computer (Easiest)
-1. Download `Folio_Fixed.html` (or clone this repo).
-2. Double-click `Folio_Fixed.html` to open it in your browser.
-3. Bookmark the tab so you can open it anytime.
+### Option 1: Windows (Easiest — Nothing to Download!)
+1. Unzip `folio-repo.zip`.
+2. Double-click **`Start-Folio-Windows.bat`**.
+3. Folio starts quietly in the background and opens in your browser.
+4. Copy any word in any app—it shows up on your Folio page by itself!
 
-### Option B: Host Your Own Copy on GitHub Pages
-1. Rename `Folio_Fixed.html` to `index.html`.
-2. Push `index.html` and `README.md` to your GitHub repo.
-3. Go to **Settings → Pages**, choose **Deploy from a branch** (`main` / `(root)`), and click **Save**.
-4. Open your GitHub Pages URL. Even when hosted online, every visitor's notes stay strictly inside their own browser.
-
----
-
-## Step-by-Step: How to Use Folio
-
-1. **Add text to your page**
-   - Click **Paste from clipboard** to grab what you just copied.
-   - Or press `Ctrl+V` (`Cmd+V` on Mac) anywhere on the page outside a text box.
-   - Or type a note + optional title on the left and click **Save note** (or `Ctrl/Cmd+Enter`).
-2. **Find & reuse**
-   - Type in **Search saved copies...** to filter notes or titles.
-   - Click **Copy** to put any entry back onto your clipboard.
-   - Click **☆** to pin important notes and filter with **Pinned**.
-3. **Keep it private**
-   - Click **Mask text** to hide words on screen.
-   - Click **Lock** to protect the view with a passcode.
+**Make it start automatically when you turn on your PC (optional):**
+1. Press `Win + R` on your keyboard, type `shell:startup`, and press **Enter**.
+2. Right-click `Start-Folio-Windows.bat` → **Create shortcut**, and drag the shortcut into that Startup folder.
 
 ---
 
-## Included Licenses
+### Option 2: Mac or Linux (Background Auto-Record)
 
-All bundled assets remain under their original licenses inside the HTML file header:
-- Tailwind CSS — MIT License
-- Lucide Icons — ISC License
-- Inter Variable Font — SIL Open Font License 1.1
+#### Step 1: Check if you already have Python
+Open **Terminal** and type:
+```bash
+python3 --version
