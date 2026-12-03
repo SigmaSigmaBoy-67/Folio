@@ -10,6 +10,8 @@ A quiet, offline clipboard history page—no accounts, no cloud, no setup.
 
 1. Click **`Folio_Fixed.html`** in the file list above.
 2. Click the **Download** button (or the download icon) on the file page.
+   <img width="430" height="101" alt="image" src="https://github.com/user-attachments/assets/ada9bbe7-497e-4ae0-beeb-92cc14c2f726" />
+
 3. Double-click the downloaded `Folio_Fixed.html` file to open it in your browser.
 
 That's it. Press **`Ctrl+V`** (or **`Cmd+V`** on Mac) anywhere on the page to save what you copied.
