@@ -8,10 +8,11 @@ A quiet, offline clipboard history page—no accounts, no cloud, no setup.
 
 ## Start in 10 Seconds
 
-1. Click **`Folio_Fixed.html`** above and click the **Download** button.
-2. Double-click the downloaded file to open it.
+1. Click **`Folio_Fixed.html`** in the file list above.
+2. Click the **Download** button (or the download icon) on the file page.
+3. Double-click the downloaded `Folio_Fixed.html` file to open it in your browser.
 
-That's it. It opens right in your browser—press **`Ctrl+V`** (or **`Cmd+V`** on Mac) anywhere on the page to save what you copied.
+That's it. Press **`Ctrl+V`** (or **`Cmd+V`** on Mac) anywhere on the page to save what you copied.
 
 ### Want Automatic Background Recording from Every App?
 
@@ -40,7 +41,7 @@ That's it. It opens right in your browser—press **`Ctrl+V`** (or **`Cmd+V`** o
 ---
 
 <details>
-<summary><strong>Need to install Node.js or Python or stop the background helper?</strong></summary>
+<summary><strong>Need to install Node.js or Python, or stop the background helper?</strong></summary>
 
 ### Install Node.js or Python 3
 
